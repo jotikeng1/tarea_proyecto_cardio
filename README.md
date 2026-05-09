@@ -34,3 +34,6 @@ c727a56 feat: limpieza de valores invalidos y duplicados
 7ab2434 feat: cargar dataset cardiovascular desde UCI
 b9ed134 chore: agregar notebook principal del pipeline
 cb699c0 chore: inicializar estructura del proyecto
+
+## Resultado clave
+El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
